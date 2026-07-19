@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "block-tutorial/post-grid",
+	"version": "0.1.0",
+	"title": "Tutorial | Post Grid",
+	"category": "widgets",
+	"icon": "embed-photo",
+	"description": "Esto será una grilla para mostrar los posts en tarjetas",
+	"example": {},
+	"attributes": {
+		"numberOfPosts": {
+			"type": "number",
+			"default": "3"
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": true
+	},
+	"textdomain": "post-grid",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}

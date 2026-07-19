@@ -1,0 +1,98 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-block-tutorial-post-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 24px;
+
+	.card-post {
+		background: #ffffff;
+		border-radius: 12px;
+		box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+		overflow: hidden;
+		display: flex;
+		flex-direction: column;
+		border: 1px solid #f0f0f0;
+
+		.img-card {
+			width: 100%;
+			height: 180px;
+			object-fit: cover;
+			display: block;
+		}
+
+		.card-content {
+			padding: 24px;
+			display: flex;
+			flex-direction: column;
+			flex-grow: 1;
+		}
+
+		.meta-card {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			margin-bottom: 12px;
+			font-size: 13px;
+			color: #777;
+
+			.autor-card {
+				display: flex;
+				align-items: center;
+				gap: 8px;
+				font-weight: 500;
+				color: #333;
+
+				.avatar {
+					width: 24px;
+					height: 24px;
+					border-radius: 50%;
+				}
+			}
+		}
+
+		h3 {
+			margin: 0 0 12px 0;
+			font-size: 18px;
+			font-weight: 600;
+			line-height: 1.4;
+			color: #222;
+		}
+
+		.card-excerpt {
+			color: #666;
+			font-size: 14px;
+			line-height: 1.6;
+			margin-bottom: 20px;
+			flex-grow: 1;
+
+			p {
+				margin: 0;
+			}
+		}
+
+		.link-card {
+			color: #2563eb;
+			text-decoration: none;
+			font-weight: 500;
+			font-size: 14px;
+
+			&:hover {
+				text-decoration: underline;
+			}
+			color: #2563eb;
+			text-decoration: none;
+			font-weight: 500;
+			font-size: 14px;
+
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+	}
+}
